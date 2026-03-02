@@ -1,2 +1,6 @@
+<<<<<<< HEAD
 modified in master
 modified in first
+=======
+modified in second
+>>>>>>> second

@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 modified in first
+=======
+modified in second
+>>>>>>> second
